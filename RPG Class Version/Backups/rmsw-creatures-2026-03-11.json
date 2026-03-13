@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "exported": "2026-03-11T19:27:52.412Z",
+  "creatures": [
+    {
+      "id": "cr_skeleton_default",
+      "name": "Skeleton",
+      "category": "Undead",
+      "description": "",
+      "image": "https://drive.google.com/thumbnail?id=1S1XTZ7uoJZbyxNzCF37kZHJMGypUkUmD",
+      "attackType": "Melee",
+      "weapon": "Hands",
+      "physDmgType": "Blunt",
+      "minDmg": "1",
+      "maxDmg": "6",
+      "traits": "",
+      "weaponElementalDamage": {},
+      "attack": 10,
+      "defense": 5,
+      "armor": 0,
+      "maxHp": "10",
+      "maxGuard": 0,
+      "critChance": 0,
+      "critDamage": 100,
+      "magicAttack": 0,
+      "spellCritChance": 0,
+      "spellCritDamage": 100,
+      "spellDmgPct": 0,
+      "strength": 10,
+      "agility": 10,
+      "intelligence": 0,
+      "vitality": 0,
+      "willpower": 0,
+      "cunning": 0,
+      "speed": 20,
+      "hitSound": "https://www.dropbox.com/scl/fi/tpfywrjh9jvt2is3lx49w/thump1.mp3?rlkey=1ntvybbtskm28zx4gg4fz4vu0&st=vrvc09ko&dl=1",
+      "missSound": "https://www.dropbox.com/scl/fi/7zc5dz6xwg2lvq071og2j/miss.mp3?rlkey=gels57tllg93gs362g2o2y3uz&st=9l93reht&dl=1",
+      "attackSpeed": 2,
+      "damageImmunities": [
+        "Poison"
+      ],
+      "damageMultipliers": {
+        "Blunt": 1.2,
+        "Fire": 1.5,
+        "Light": 1.5
+      },
+      "resistances": {
+        "Piercing/Slashing": 50
+      },
+      "immuneConditions": [
+        "Bleeding",
+        "Shocked",
+        "Dazed",
+        "Stunned",
+        "Asleep",
+        "Poisoned",
+        "Charmed",
+        "Blind",
+        "Gut Punched",
+        "Feared",
+        "Enraged",
+        "Confused",
+        "Deafened",
+        "Fatigued"
+      ],
+      "startingConditions": [],
+      "talents": []
+    }
+  ]
+}
